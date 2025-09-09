@@ -31,3 +31,6 @@ body {
   background-repeat: no-repeat;
   background-position: center;
 }
+a {
+  font-size: 20px;
+}
